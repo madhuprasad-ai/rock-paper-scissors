@@ -14,7 +14,7 @@ A simple command-line game written in Python, where you play against the compute
 ## How to run
 
 ```
-python "Rock Paper Scissors (GAME).py"
+python "rock_paper_scissors.py"
 ```
 
 Type `rock`, `paper` or `scissors` to play, or `q` to quit.
